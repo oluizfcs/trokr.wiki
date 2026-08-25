@@ -1,2 +1,9 @@
+> Esta versão é um rascunho que será publicada em 08/09/2026
+
 Welcome to the trokr wiki!
-![Diagrama de classes inicial](images/diagrama-classes.png)
+
+[Modelagem Estrutural](Modelagem-Estrutural.md)
+
+[Modelagem Dinâmica](Modelagem-Dinamica.md)
+
+https://github.com/binkley/wiki-docs
