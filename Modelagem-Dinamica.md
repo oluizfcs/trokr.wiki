@@ -10,6 +10,7 @@
 >           - Ativa
 >           - Negociado
 >           - Finalizado
+>           - Cancelado
 >       - Estados de Contrapoposta (ENUM)
 >           - Cancelado
 >           - Em análise
@@ -18,4 +19,5 @@
 >               - [Rascunho, Homologação, Ativa] ---> Cancelado
 >               - Negociado ---> Ativa
 >           - contrapoposta
->               - [Em Análise, Negociado] ---> Recusado
+>               - [Em Análise, Negociado] ---> Recusado 
+>               - [Rascunho, Em Análise]  ---> Cancelado
